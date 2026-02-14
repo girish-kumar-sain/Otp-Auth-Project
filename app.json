@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "OTP Auth",
+    "slug": "otp-auth-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.otpauth.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.otpauth.app"
+    }
+  }
+}
